@@ -1,0 +1,6 @@
+{
+  "name": "The Godwin's",
+  "description": "Artisanal Bakery & Gourmet Chocolatier e-commerce store featuring fresh fudgy brownies, cookies, mousse jars, handcrafted chocolates, custom box builder, instant product search, and secure checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
